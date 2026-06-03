@@ -1,0 +1,6 @@
+{
+  "name": "Craft & Betray",
+  "description": "A funny, chaotic voxel social deduction game set on a floating space archipelago, inspired by Minecraft and Among Us.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

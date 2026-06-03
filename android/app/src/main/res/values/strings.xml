@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Craft &amp; Betray</string>
+    <string name="title_activity_main">Craft &amp; Betray</string>
+    <string name="package_name">com.craft.betray</string>
+    <string name="custom_url_scheme">com.craft.betray</string>
+</resources>
